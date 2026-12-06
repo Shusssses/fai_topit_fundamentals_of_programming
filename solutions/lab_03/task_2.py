@@ -32,8 +32,8 @@ def bin_search(arr, target):
 measurements = []
 for _ in range(1000):
     measurements.append(randint(0, 100))
-#val = int(input('Введите число: '))
-val = randint(0, 103)
+val = int(input('Введите число: '))
+#val = randint(0, 103)
 print(measurements, '\n', val)
 su = 0
 mini = measurements[0]
